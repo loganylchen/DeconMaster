@@ -1,0 +1,9 @@
+.Rproj.user
+.Rhistory
+.RData
+*.Rproj
+src/*.o
+src/*.so
+inst/doc
+Meta
+docs/

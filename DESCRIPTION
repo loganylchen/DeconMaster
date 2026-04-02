@@ -1,0 +1,40 @@
+Package: DeconMaster
+Title: Unified Immune Cell Deconvolution from Bulk Gene Expression
+Version: 0.1.0
+Authors@R:
+    person("Logan", "Developer", , "logan@example.com", role = c("aut", "cre"))
+Description: A unified framework for immune cell deconvolution from bulk
+    gene expression data. Integrates multiple deconvolution methods
+    (CIBERSORT, MCP-counter, xCell, EPIC, quanTIseq, BayesPrism) with
+    AI-driven adaptive method selection and Bayesian uncertainty
+    quantification. Provides consensus estimates with confidence intervals
+    across methods.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.1
+Depends: R (>= 4.3)
+Imports:
+    e1071,
+    randomForest,
+    glmnet,
+    Matrix,
+    nnls,
+    ggplot2,
+    pheatmap,
+    dplyr,
+    tidyr,
+    rlang,
+    reticulate,
+    stats,
+    utils,
+    methods
+Suggests:
+    testthat (>= 3.0),
+    knitr,
+    rmarkdown,
+    BiocParallel,
+    basilisk
+Config/testthat/edition: 3
+biocViews: ImmunoOncology, GeneExpression, Transcriptomics, Software
+VignetteBuilder: knitr
